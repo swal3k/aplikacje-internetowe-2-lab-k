@@ -1,0 +1,32 @@
+.details-container > div:first-child {
+  margin-bottom: 20px;
+}
+
+.person {
+  border: 1px solid black;
+  background: white;
+  padding: 0 25px 25px;
+  max-width: 400px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  row-gap: 4px;
+  margin: 0;
+}
+
+dd {
+  margin: 0;
+}
+
+.address {
+  background: #eeeeee;
+  margin: 20px -25px 0;
+  padding: 10px 25px;
+}
+
+.alert {
+  color: #b00020;
+  font-weight: bold;
+}

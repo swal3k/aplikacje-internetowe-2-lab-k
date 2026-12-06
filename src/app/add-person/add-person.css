@@ -1,0 +1,27 @@
+form {
+  max-width: 750px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 4px;
+  font-size: 1rem;
+}
+
+.address {
+  background: #eeeeee;
+  padding: 10px 0;
+  margin: 15px 0;
+}
+
+button {
+  width: 250px;
+  padding: 4px;
+  cursor: pointer;
+}
